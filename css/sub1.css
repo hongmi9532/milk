@@ -1,0 +1,184 @@
+body{
+  font-family: 'GMarketSans_m';
+  color: #101010;
+  letter-spacing: -3%;
+}
+
+h2{
+  font-size: 40px;
+  font-family: 'GMarketSans_b';
+}
+
+p{
+  font-size: 24px;
+}
+
+header{
+  width: 100%;
+  overflow: hidden;
+  position: absolute;
+}
+
+header .header_i{
+  max-width: 1400px;
+  margin: auto;
+
+}
+
+header .header_i .top{
+  max-width: 1400px;
+  height: 115px;
+  display: flex;
+  align-items: center;
+}
+
+header .header_i .top .logo{
+  align-self: center;
+  color: #fff;
+}
+
+header .header_i .top nav{
+  margin-left: 155px;
+}
+
+header .header_i .top nav ul{
+  display: flex;
+  gap: 0 60px;
+  font-size: 20px;
+}
+
+header .header_i .top nav ul li{
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+
+header .header_i .top .m_icon{
+  display: flex;
+  align-items: center;
+  gap: 0 24px;
+  margin-left: auto;
+}
+.main{
+  background-image: url(../img/sub1/main.png);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 960px;
+
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 10%;
+  align-items: center;
+}
+
+.main .text {
+  max-width: 600px;   
+}
+.main .text h3{
+  font-family: 'GMarketSans_l';
+  font-size: 28px;
+}
+.main .text h2{
+  font-size: 50px;
+  margin: 20px 0;
+}
+.main .text p{
+  font-size: 22px;
+  margin-bottom: 50px;
+}
+.main a{
+  min-width: 210px;
+  min-height: 50px;
+  background-color: #E60012;
+  border-radius: 90px;
+  padding: 16px 32px;
+  color: #fff;
+  font-size: 20px;
+  font-family: 'GMarketSans_l';
+}
+
+.product{
+  width: 100%;
+  padding: 0 16px;
+  margin-top: 250px;
+}
+
+.product .product_i{
+  max-width: 1400px;
+  overflow: hidden;
+  margin: auto;
+}
+
+.product .product_i .text{
+  text-align: center;
+  align-content: center;
+}
+.product .product_i .text p{
+  font-size: 15px;
+  letter-spacing: 6px;
+  color: #E60012;
+  font-family: 'GMarketSans_l';
+}
+.product .product_i .text h3{
+ font-size: 40px;
+ font-family: 'GMarketSans_b';
+ margin-bottom: 10px;
+}
+.product .product_i .text .line{
+  max-width: 140px;
+  height: 3px;
+  background-color: #E60012;
+  margin: auto;
+}
+.product .product_i .allbox{
+  margin-top: 100px;
+ display: grid;
+ grid-template-columns: repeat(5,1fr);
+ justify-content: space-between;
+ gap: 0 35px;
+}
+.product .product_i .allbox .box figure{
+  max-width: 250px;
+  min-height: 250px;
+  width: 100%;
+  background-color: #E0FACC;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.product .product_i .allbox .box:nth-child(2) figure{
+  background-color: #FFCEB4;
+}
+.product .product_i .allbox .box:nth-child(3) figure{
+  background-color: #FDF5C7;
+}
+.product .product_i .allbox .box:nth-child(4) figure{
+  background-color: #F8EAC4; 
+}
+.product .product_i .allbox .box:nth-child(5) figure{
+  background-color: #FFE3E3;
+}
+.product .product_i .allbox .box p{
+  text-align: center; 
+  margin-top: 50px;
+  font-size: 25px;
+}
+.product .product_i .round{
+  display: flex;
+  margin-top: 50px;
+  gap: 0 16px;
+  justify-content: center;
+}
+.product .product_i .round .circle{
+  min-width: 15px;
+  min-height: 15px;
+  background-color: #E60012;
+  border-radius: 100%;
+}
+.product .product_i .round .circle02{
+  background-color: #fff;
+  border: 0.3px solid #E60012;
+}
+
